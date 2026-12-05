@@ -54,4 +54,5 @@ BUILD SUCCESSFUL
 [![DEV.to](https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/vladleesi)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@vladleesi)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/vladleesi)
+[![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/vladleesi.dev)
 [![RSS](https://img.shields.io/badge/RSS-F88900?style=for-the-badge&logo=rss&logoColor=white)](https://vladleesi.dev/feed.xml)
