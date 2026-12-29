@@ -42,6 +42,7 @@ BUILD SUCCESSFUL
 | :--- | :--- |
 | [Braindance](https://github.com/vladleesi/braindance) | Game discovery across Android, iOS, and Web. |
 | [Sideword](https://github.com/vladleesi/sideword) | Privacy-focused, self-hosted messaging. |
+| [difficode](https://github.com/vladleesi/difficode) | Local, browser-based code review for AI coding agents. |
 | [KMP ShareKit](https://github.com/vladleesi/kmp-sharekit) | Cross-platform sharing for Kotlin Multiplatform. |
 
 ### Get in Touch
