@@ -38,12 +38,18 @@ BUILD SUCCESSFUL
 
 ### Currently Building
 
+<a href="https://braindancegg.com"><img src="braindance.png" alt="Braindance: find what to play next. For Android, iOS, and Web." width="100%"></a>
+
+**[Braindance](https://braindancegg.com)** helps you find what to play next: popular and upcoming games, similar titles, and free giveaways in one place. I build all of it, from the Android, iOS, and web apps ([source](https://github.com/vladleesi/braindance)) to the backend.
+
+### Developer Tools & Side Projects
+
 | Project | Description |
 | :--- | :--- |
-| [Braindance](https://github.com/vladleesi/braindance) | Game discovery across Android, iOS, and Web. |
-| [Sideword](https://github.com/vladleesi/sideword) | Privacy-focused, self-hosted messaging. |
+| [Crosspostrophe](https://github.com/vladleesi/crosspostrophe) | Article converter for Markdown, HTML, Medium, and DEV. |
 | [Difficode](https://github.com/vladleesi/difficode) | Local, browser-based code review for AI coding agents. |
 | [KMP ShareKit](https://github.com/vladleesi/kmp-sharekit) | Cross-platform sharing for Kotlin Multiplatform. |
+| [Sideword](https://github.com/vladleesi/sideword) | Privacy-focused, self-hosted messaging. |
 
 ### Get in Touch
 
